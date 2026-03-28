@@ -1,0 +1,6 @@
+"Motif.ID","Alt.ID","Sequence.Name","Strand","Start","End","p.value","q.value","Matched.Sequence"
+"MA0726.2","VSX2","NOTCH1","-",17829,17835,9.66e-05,1,"CTAATTA"
+"MA0726.2","VSX2","NOTCH1","-",61832,61838,9.66e-05,1,"CTAATTA"
+"MA0726.2","VSX2","NOTCH1","+",201082,201088,9.66e-05,1,"CTAATTA"
+"MA0726.2","VSX2","NOTCH1","-",201083,201089,9.66e-05,1,"CTAATTA"
+"MA0726.2","VSX2","NOTCH1","+",212538,212544,9.66e-05,1,"CTAATTA"
